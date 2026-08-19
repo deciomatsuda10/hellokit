@@ -1,0 +1,359 @@
+/* RESET */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+/* PÁGINA */
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.landing-page {
+  min-height: 100vh;
+
+  transition:
+    background-color 0.3s ease,
+    color 0.3s ease;
+}
+
+
+/* ========================= */
+/* TEMA CLARO */
+/* ========================= */
+
+.tema-claro {
+  background-color: #ffeef5;
+  color: #444;
+}
+
+.tema-claro .header {
+  background-color: #ffb6d5;
+}
+
+.tema-claro .card {
+  background-color: #ffffff;
+}
+
+.tema-claro .empty-state {
+  background-color: #ffffff;
+}
+
+.tema-claro .empty-state p {
+  color: #666;
+}
+
+
+/* ========================= */
+/* TEMA ESCURO */
+/* ========================= */
+
+.tema-escuro {
+  background-color: #4a1630;
+  color: #ffffff;
+}
+
+.tema-escuro .header {
+  background-color: #741f49;
+}
+
+.tema-escuro .card {
+  background-color: #681d43;
+
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
+}
+
+.tema-escuro .card h2 {
+  color: #ffb6d5;
+}
+
+.tema-escuro .card p {
+  color: #f8dce8;
+}
+
+.tema-escuro .card strong {
+  color: #ffb6d5;
+}
+
+.tema-escuro .card .descricao {
+  color: #f5cddd;
+}
+
+.tema-escuro .card-id {
+  background-color: #8f3564;
+  color: #ffe3ef;
+}
+
+.tema-escuro .empty-state {
+  background-color: #681d43;
+}
+
+.tema-escuro .empty-state h2 {
+  color: #ffb6d5;
+}
+
+.tema-escuro .empty-state p {
+  color: #f5cddd;
+}
+
+
+/* ========================= */
+/* CABEÇALHO */
+/* ========================= */
+
+.header {
+  text-align: center;
+
+  padding: 40px 20px;
+
+  transition: background-color 0.3s ease;
+}
+
+.header h1 {
+  color: #ffffff;
+
+  font-size: 36px;
+
+  margin-bottom: 10px;
+}
+
+.header p {
+  color: #ffffff;
+
+  font-size: 18px;
+}
+
+
+/* ========================= */
+/* BOTÃO DE TEMA */
+/* ========================= */
+
+.theme-button {
+  margin-top: 20px;
+
+  padding: 12px 20px;
+
+  border: 2px solid #ffffff;
+
+  border-radius: 25px;
+
+  background-color: #ffffff;
+
+  color: #a9366b;
+
+  font-size: 16px;
+
+  font-weight: bold;
+
+  cursor: pointer;
+
+  transition:
+    transform 0.2s ease,
+    background-color 0.2s ease;
+}
+
+.theme-button:hover {
+  transform: scale(1.05);
+}
+
+.tema-escuro .theme-button {
+  background-color: #ffb6d5;
+
+  color: #681d43;
+}
+
+
+/* ========================= */
+/* FILTRO */
+/* ========================= */
+
+.filter-container {
+  margin: 25px auto 0;
+
+  max-width: 400px;
+
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 8px;
+}
+
+.filter-container label {
+  font-weight: bold;
+
+  color: #ffffff;
+}
+
+.filter-container input {
+  padding: 12px;
+
+  border: 2px solid #ffffff;
+
+  border-radius: 8px;
+
+  font-size: 16px;
+
+  outline: none;
+}
+
+.filter-container input:focus {
+  border-color: #d94f8a;
+}
+
+
+/* ========================= */
+/* ÁREA DOS CARDS */
+/* ========================= */
+
+.cards-container {
+  max-width: 1200px;
+
+  margin: 0 auto;
+
+  padding: 40px 20px;
+}
+
+
+/* ========================= */
+/* GRID DOS CARDS */
+/* ========================= */
+
+.cards-grid {
+  display: grid;
+
+  grid-template-columns: repeat(
+    auto-fit,
+    minmax(250px, 1fr)
+  );
+
+  gap: 25px;
+}
+
+
+/* ========================= */
+/* CARD */
+/* ========================= */
+
+.card {
+  border-radius: 15px;
+
+  padding: 25px;
+
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease,
+    background-color 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.18);
+}
+
+
+/* ========================= */
+/* ID DO CARD */
+/* ========================= */
+
+.card-id {
+  display: inline-block;
+
+  padding: 5px 10px;
+
+  border-radius: 20px;
+
+  font-size: 13px;
+
+  font-weight: bold;
+
+  margin-bottom: 12px;
+}
+
+
+/* ========================= */
+/* TÍTULO */
+/* ========================= */
+
+.card h2 {
+  color: #d94f8a;
+
+  font-size: 22px;
+
+  margin-bottom: 15px;
+}
+
+
+/* ========================= */
+/* INFORMAÇÕES */
+/* ========================= */
+
+.card p {
+  margin-bottom: 8px;
+
+  line-height: 1.4;
+}
+
+.card strong {
+  color: #a9366b;
+}
+
+
+/* ========================= */
+/* DESCRIÇÃO */
+/* ========================= */
+
+.card .descricao {
+  margin-top: 15px;
+
+  line-height: 1.5;
+}
+
+
+/* ========================= */
+/* CARD EM DESTAQUE */
+/* ========================= */
+
+.destaque {
+  display: inline-block;
+
+  margin-top: 12px;
+
+  padding: 7px 12px;
+
+  background-color: #ffd85c;
+
+  color: #5c4a00;
+
+  border-radius: 8px;
+
+  font-weight: bold;
+
+  font-size: 14px;
+}
+
+
+/* ========================= */
+/* NENHUM RESULTADO */
+/* ========================= */
+
+.empty-state {
+  text-align: center;
+
+  padding: 40px;
+
+  border-radius: 15px;
+
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.empty-state h2 {
+  color: #d94f8a;
+
+  margin-bottom: 10px;
+}

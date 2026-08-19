@@ -1,0 +1,223 @@
+/* RESET */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+/* PÁGINA */
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #ffeef5;
+  color: #444;
+}
+
+.landing-page {
+  min-height: 100vh;
+}
+
+
+/* CABEÇALHO */
+
+.header {
+  text-align: center;
+  padding: 40px 20px;
+  background-color: #ffb6d5;
+}
+
+.header h1 {
+  color: #ffffff;
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.header p {
+  color: #ffffff;
+  font-size: 18px;
+}
+
+
+/* FILTRO */
+
+.filter-container {
+  margin: 25px auto 0;
+  max-width: 400px;
+
+  display: flex;
+  flex-direction: column;
+
+  gap: 8px;
+}
+
+.filter-container label {
+  font-weight: bold;
+  color: #ffffff;
+}
+
+.filter-container input {
+  padding: 12px;
+
+  border: 2px solid #ffffff;
+  border-radius: 8px;
+
+  font-size: 16px;
+
+  outline: none;
+}
+
+.filter-container input:focus {
+  border-color: #d94f8a;
+}
+
+
+/* ÁREA DOS CARDS */
+
+.cards-container {
+  max-width: 1200px;
+
+  margin: 0 auto;
+
+  padding: 40px 20px;
+}
+
+
+/* GRID DOS CARDS */
+
+.cards-grid {
+  display: grid;
+
+  grid-template-columns: repeat(
+    auto-fit,
+    minmax(250px, 1fr)
+  );
+
+  gap: 25px;
+}
+
+
+/* CARD */
+
+.card {
+  background-color: #ffffff;
+
+  border-radius: 15px;
+
+  padding: 25px;
+
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.18);
+}
+
+
+/* ID DO CARD */
+
+.card-id {
+  display: inline-block;
+
+  background-color: #f3d1e1;
+
+  color: #a9366b;
+
+  padding: 5px 10px;
+
+  border-radius: 20px;
+
+  font-size: 13px;
+
+  font-weight: bold;
+
+  margin-bottom: 12px;
+}
+
+
+/* TÍTULO */
+
+.card h2 {
+  color: #d94f8a;
+
+  font-size: 22px;
+
+  margin-bottom: 15px;
+}
+
+
+/* INFORMAÇÕES */
+
+.card p {
+  margin-bottom: 8px;
+
+  line-height: 1.4;
+}
+
+.card strong {
+  color: #a9366b;
+}
+
+
+/* DESCRIÇÃO */
+
+.card .descricao {
+  margin-top: 15px;
+
+  color: #666;
+
+  line-height: 1.5;
+}
+
+
+/* CARD EM DESTAQUE */
+
+.destaque {
+  display: inline-block;
+
+  margin-top: 12px;
+
+  padding: 7px 12px;
+
+  background-color: #ffd85c;
+
+  color: #5c4a00;
+
+  border-radius: 8px;
+
+  font-weight: bold;
+
+  font-size: 14px;
+}
+
+
+/* NENHUM RESULTADO */
+
+.empty-state {
+  text-align: center;
+
+  background-color: #ffffff;
+
+  padding: 40px;
+
+  border-radius: 15px;
+
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.empty-state h2 {
+  color: #d94f8a;
+
+  margin-bottom: 10px;
+}
+
+.empty-state p {
+  color: #666;
+}

@@ -1,0 +1,302 @@
+[
+  {
+    "id": 1,
+    "titulo": "Hello Kitty - Edição Limitada",
+    "personagem": "Hello Kitty",
+    "categoria": "Edição Limitada",
+    "tipo": "Golden Glitter",
+    "destaque": true,
+    "descricao": "Card super especial de edição limitada do Starter Pack.",
+    "imagem": "https://via.placeholder.com/150"
+  },
+  {
+    "id": 2,
+    "titulo": "My Melody e Kuromi",
+    "personagem": "My Melody",
+    "categoria": "Especial",
+    "tipo": "Rainbow",
+    "destaque": false,
+    "descricao": "Card com acabamento brilhante mostrando a amizade da turma.",
+    "imagem": "https://via.placeholder.com/150"
+  },
+  {
+    "id": 3,
+    "titulo": "Keroppi no Parque",
+    "personagem": "Keroppi",
+    "categoria": "Base",
+    "tipo": "Comum",
+    "destaque": false,
+    "descricao": "Keroppi aproveitando um dia ensolarado com os amigos.",
+    "imagem": "https://via.placeholder.com/150"
+  },
+  {
+    "id": 4,
+    "titulo": "Cinnamoroll Estelar",
+    "personagem": "Cinnamoroll",
+    "categoria": "Especial",
+    "tipo": "Glitter Wave",
+    "destaque": true,
+    "descricao": "Card com efeito de onda brilhante e azul celestial.",
+    "imagem": "https://via.placeholder.com/150"
+  },
+  {
+    "id": 5,
+    "titulo": "Pompompurin Lancheira",
+    "personagem": "Pompompurin",
+    "categoria": "Base",
+    "tipo": "Comum",
+    "destaque": false,
+    "descricao": "Pompompurin saboreando seu pudim favorito no piquenique.",
+    "imagem": "https://via.placeholder.com/150"
+  },
+  {
+    "id": 6,
+    "titulo": "Badtz-Maru Rocker",
+    "personagem": "Badtz-Maru",
+    "categoria": "Especial",
+    "tipo": "Holográfico",
+    "destaque": true,
+    "descricao": "Card holográfico com Badtz-Maru tocando contrabaixo elétrico.",
+    "imagem": "https://via.placeholder.com/150"
+  },
+  {
+    "id": 7,
+    "titulo": "Pochacco Maratonista",
+    "personagem": "Pochacco",
+    "categoria": "Base",
+    "tipo": "Comum",
+    "destaque": false,
+    "descricao": "Pochacco praticando esportes ao ar livre na praia.",
+    "imagem": "https://via.placeholder.com/150"
+  },
+  {
+    "id": 8,
+    "titulo": "Kuromi Rebounder",
+    "personagem": "Kuromi",
+    "categoria": "Edição Limitada",
+    "tipo": "Silver Sparkle",
+    "destaque": true,
+    "descricao": "Card prateado com efeito visual de estrelas negras da Kuromi.",
+    "imagem": "https://via.placeholder.com/150"
+  },
+  {
+    "id": 9,
+    "titulo": "Tuxedosam Elegante",
+    "personagem": "Tuxedosam",
+    "categoria": "Base",
+    "tipo": "Comum",
+    "destaque": false,
+    "descricao": "Tuxedosam experimentando sua vasta coleção de gravatas borboleta.",
+    "imagem": "https://via.placeholder.com/150"
+  },
+  {
+    "id": 10,
+    "titulo": "Little Twin Stars Céu",
+    "personagem": "Kiki & Lala",
+    "categoria": "Especial",
+    "tipo": "Rainbow",
+    "destaque": false,
+    "descricao": "Kiki e Lala viajando pelas nuvens cor-de-rosa no céu noturno.",
+    "imagem": "https://via.placeholder.com/150"
+  },
+  {
+    "id": 11,
+    "titulo": "Hello Kitty Confeiteira",
+    "personagem": "Hello Kitty",
+    "categoria": "Base",
+    "tipo": "Comum",
+    "destaque": false,
+    "descricao": "Hello Kitty preparando delícias na cozinha para seus amigos.",
+    "imagem": "https://via.placeholder.com/150"
+  },
+  {
+    "id": 12,
+    "titulo": "Gudetama Preguiçoso",
+    "personagem": "Gudetama",
+    "categoria": "Base",
+    "tipo": "Comum",
+    "destaque": false,
+    "descricao": "Gudetama descansando confortavelmente sobre uma fatia de pão.",
+    "imagem": "https://via.placeholder.com/150"
+  },
+  {
+    "id": 13,
+    "titulo": "Hangyodon Mergulhador",
+    "personagem": "Hangyodon",
+    "categoria": "Base",
+    "tipo": "Comum",
+    "destaque": false,
+    "descricao": "Hangyodon explorando os mistérios do fundo do oceano.",
+    "imagem": "https://via.placeholder.com/150"
+  },
+  {
+    "id": 14,
+    "titulo": "My Melody Florista",
+    "personagem": "My Melody",
+    "categoria": "Especial",
+    "tipo": "Glitter Wave",
+    "destaque": false,
+    "descricao": "My Melody colhendo flores silvestres em uma manhã ensolarada.",
+    "imagem": "https://via.placeholder.com/150"
+  },
+  {
+    "id": 15,
+    "titulo": "Chococat Curioso",
+    "personagem": "Chococat",
+    "categoria": "Base",
+    "tipo": "Comum",
+    "destaque": false,
+    "descricao": "Chococat sempre atento às novidades com seus bigodes antena.",
+    "imagem": "https://via.placeholder.com/150"
+  },
+  {
+    "id": 16,
+    "titulo": "Cinnamoroll nas Nuvens",
+    "personagem": "Cinnamoroll",
+    "categoria": "Edição Limitada",
+    "tipo": "Golden Glitter",
+    "destaque": true,
+    "descricao": "Card dourado brilhante com Cinnamoroll voando alto no céu.",
+    "imagem": "https://via.placeholder.com/150"
+  },
+  {
+    "id": 17,
+    "titulo": "Keroppi no Barco",
+    "personagem": "Keroppi",
+    "categoria": "Base",
+    "tipo": "Comum",
+    "destaque": false,
+    "descricao": "Keroppi navegando com seu barquinho pelo lago Donut.",
+    "imagem": "https://via.placeholder.com/150"
+  },
+  {
+    "id": 18,
+    "titulo": "Pompompurin e Amigos",
+    "personagem": "Pompompurin",
+    "categoria": "Especial",
+    "tipo": "Holográfico",
+    "destaque": true,
+    "descricao": "Pompompurin se divertindo em um encontro cheio de brincadeiras.",
+    "imagem": "https://via.placeholder.com/150"
+  },
+  {
+    "id": 19,
+    "titulo": "Hello Kitty Artista",
+    "personagem": "Hello Kitty",
+    "categoria": "Base",
+    "tipo": "Comum",
+    "destaque": false,
+    "descricao": "Hello Kitty pintando uma linda tela ao ar livre no jardim.",
+    "imagem": "https://via.placeholder.com/150"
+  },
+  {
+    "id": 20,
+    "titulo": "Kuromi Motoqueira",
+    "personagem": "Kuromi",
+    "categoria": "Especial",
+    "tipo": "Rainbow",
+    "destaque": false,
+    "descricao": "Kuromi pronta para acelerar em sua mini moto roxa estilosa.",
+    "imagem": "https://via.placeholder.com/150"
+  },
+  {
+    "id": 21,
+    "titulo": "Badtz-Maru Chefe",
+    "personagem": "Badtz-Maru",
+    "categoria": "Base",
+    "tipo": "Comum",
+    "destaque": false,
+    "descricao": "Badtz-Maru posando de maneira importante com seu terno escuro.",
+    "imagem": "https://via.placeholder.com/150"
+  },
+  {
+    "id": 22,
+    "titulo": "Pochacco e o Skate",
+    "personagem": "Pochacco",
+    "categoria": "Especial",
+    "tipo": "Glitter Wave",
+    "destaque": true,
+    "descricao": "Pochacco fazendo manobras incríveis com seu skate no parque.",
+    "imagem": "https://via.placeholder.com/150"
+  },
+  {
+    "id": 23,
+    "titulo": "Pekkle Dançarino",
+    "personagem": "Pekkle",
+    "categoria": "Base",
+    "tipo": "Comum",
+    "destaque": false,
+    "descricao": "Pekkle ensaiando novos passos de dança ao som de música alegre.",
+    "imagem": "https://via.placeholder.com/150"
+  },
+  {
+    "id": 24,
+    "titulo": "Little Twin Stars Desejo",
+    "personagem": "Kiki & Lala",
+    "categoria": "Edição Limitada",
+    "tipo": "Silver Sparkle",
+    "destaque": true,
+    "descricao": "Card reluzente com as estrelas cadentes realizando desejos.",
+    "imagem": "https://via.placeholder.com/150"
+  },
+  {
+    "id": 25,
+    "titulo": "Tuxedosam Sorveteiro",
+    "personagem": "Tuxedosam",
+    "categoria": "Base",
+    "tipo": "Comum",
+    "destaque": false,
+    "descricao": "Tuxedosam saboreando uma enorme casquinha de sorvete triplo.",
+    "imagem": "https://via.placeholder.com/150"
+  },
+  {
+    "id": 26,
+    "titulo": "Hello Kitty Viagem",
+    "personagem": "Hello Kitty",
+    "categoria": "Especial",
+    "tipo": "Rainbow",
+    "destaque": false,
+    "descricao": "Hello Kitty com suas malas prontas para uma aventura inesquecível.",
+    "imagem": "https://via.placeholder.com/150"
+  },
+  {
+    "id": 27,
+    "titulo": "My Melody Pijama",
+    "personagem": "My Melody",
+    "categoria": "Base",
+    "tipo": "Comum",
+    "destaque": false,
+    "descricao": "My Melody pronta para dormir após um longo dia de brincadeiras.",
+    "imagem": "https://via.placeholder.com/150"
+  },
+  {
+    "id": 28,
+    "titulo": "Keroppi e a Chuva",
+    "personagem": "Keroppi",
+    "categoria": "Base",
+    "tipo": "Comum",
+    "destaque": false,
+    "descricao": "Keroppi se divertindo saltando em poças de água após a chuva.",
+    "imagem": "https://via.placeholder.com/150"
+  },
+  {
+    "id": 29,
+    "titulo": "Cinnamoroll Padeiro",
+    "personagem": "Cinnamoroll",
+    "categoria": "Base",
+    "tipo": "Comum",
+    "destaque": false,
+    "descricao": "Cinnamoroll ajudando a assar pães e rolinhos de canela quentinhos.",
+    "imagem": "https://via.placeholder.com/150"
+  },
+  {
+    "id": 30,
+    "titulo": "Hello Kitty & Amigos Festa",
+    "personagem": "Hello Kitty",
+    "categoria": "Edição Limitada",
+    "tipo": "Golden Glitter",
+    "destaque": true,
+    "descricao": "O card supremo celebrando a amizade de toda a turma Sanrio.",
+    "imagem": "https://via.placeholder.com/150"
+  }
+]
